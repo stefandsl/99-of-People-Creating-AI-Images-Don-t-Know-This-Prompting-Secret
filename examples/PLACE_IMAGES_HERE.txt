@@ -1,0 +1,20 @@
+Place your example images in this folder:
+
+Character Consistency Examples:
+- character-original.jpg (original character/person)
+- character-edit1.jpg (first edit showing consistency)
+- character-edit2.jpg (second edit showing consistency)
+- character-edit3.jpg (third edit showing consistency)
+
+Real Estate Examples:
+- real-estate-input.jpg (empty room photo)
+- real-estate-modern.jpg (modern furnished version)
+- real-estate-classic.jpg (classic furnished version)
+- real-estate-minimal.jpg (minimal furnished version)
+
+LinkedIn Examples:
+- linkedin-tech.jpg (tech-themed background with your headshot)
+- linkedin-creative.jpg (creative-themed background with your headshot)
+- linkedin-professional.jpg (professional-themed background with your headshot)
+
+All images will be automatically displayed in the presentation slides.
